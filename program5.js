@@ -17,7 +17,7 @@ let Amount = Number(transactionAmount);
 if (username === enteredUsername && password === enteredPassword) {
     if (accountActive && !accountBlocked) {
         console.log("Login Successful");
-        console.log("Account Balance: " + Amount);
+        console.log("Account Balance: " + balance);
     }
 }
 
